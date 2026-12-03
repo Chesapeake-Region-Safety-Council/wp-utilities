@@ -22,6 +22,7 @@ class Contact {
 	public const string FIELD_WORK_PHONE      = 'npe01__WorkPhone__c';
 	public const string FIELD_PREFERRED_PHONE = 'npe01__PreferredPhone__c';
 	public const string FIELD_PREFERRED_EMAIL = 'npe01__Preferred_Email__c';
+	public const string FIELD_TITLE = 'Title';
 	// we are using the mailing address for the billing address
 	public const string FIELD_MAILING_ADDRESS_STREET       = 'MailingStreet';
 	public const string FIELD_MAILING_ADDRESS_CITY         = 'MailingCity';
