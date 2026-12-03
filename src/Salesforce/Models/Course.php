@@ -384,7 +384,7 @@ class Course extends ModelsSalesforce {
 	/**
 	 * Set the Course Languages available.
 	 *
-	 * @param string $value The completion material.
+	 * @param string $value The course language available.
 	 */
 	public function set_course_language_available( string $value ): void {
 		update_post_meta( $this->post_id, '_course_language_available', $value );
