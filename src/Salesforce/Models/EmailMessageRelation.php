@@ -18,7 +18,7 @@ class EmailMessageRelation extends ModelsSalesforce {
 	// RelationType picklist API values.
 	public const string RELATION_TYPE_TO    = 'ToAddress';
 	public const string RELATION_TYPE_CC    = 'CcAddress';
-	public const string RELATION_TYPE_BCC   = 'BccAddress';√
+	public const string RELATION_TYPE_BCC   = 'BccAddress';
 	public const string RELATION_TYPE_FROM  = 'FromAddress';
 	public const string RELATION_TYPE_OTHER = 'OtherAddress';
 }
