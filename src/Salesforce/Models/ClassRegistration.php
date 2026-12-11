@@ -69,6 +69,10 @@ class ClassRegistration extends ModelsSalesforce {
 	public const string PAYMENT_STATUS_FREE               = 'Free';
 	public const string PAYMENT_GATEWAY_VALOR = 'Valor';
 	public const string PAYMENT_GATEWAY_AUTHORIZENET = 'Authorize.NET';
+	public const string OTI_APPROVAL_APPROVED = 'Approved';
+	public const string OTI_APPROVAL_NOT_APPROVED = 'Not Approved';
+	public const string OTI_APPROVAL_PENDING = 'Pending';
+	public const string OTI_APPROVAL_OUT_OF_REGION = 'Out of Region';
 
 	/**
 	 * Get the first name of the attendee from the metadata saved in for the attendee post.
