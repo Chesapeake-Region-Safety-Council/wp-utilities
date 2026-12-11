@@ -47,6 +47,7 @@ class ClassRegistration extends ModelsSalesforce {
 	public const string FIELD_MATERIAL_SHIPPING_ZIP          = 'MaterialShippingAddress__PostalCode__s';
 	public const string FIELD_MATERIAL_SHIPPING_COUNTRY_CODE = 'MaterialShippingAddress__CountryCode__s';
 	public const string FIELD_ADDITIONAL_REGISTRATION_INFORMATION   = 'AdditionalRegistrationInformation__c';
+	public const string FIELD_PREREQUISITE_VERIFICATION_FORM_URL   = 'PrerequisiteVerificationFormURL__c';
 	public const string STATUS_REGISTERED                 = 'Registered';
 	public const string STATUS_CANCELED                   = 'Canceled';
 	public const string STATUS_INCOMPLETE                 = 'Incomplete';
