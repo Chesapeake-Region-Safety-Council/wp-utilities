@@ -22,7 +22,7 @@ class ClassRegistration extends ModelsSalesforce {
 	public const string FIELD_STUDENT_LAST_NAME = 'ClassRegistrationLastName__c';
 	public const string FIELD_STUDENT_SUFFIX_NAME = 'ClassRegistrationSuffixName__c';
 	public const string FIELD_OTI_APPROVAL                = 'OTIApproval__c';
-	public const string FIELD_OTI_APPROVAL_REASON           = 'OTIDecisionReason__c';
+	public const string FIELD_OTI_APPROVAL_MESSAGE           = 'OTIDecisionMessage__c';
 	public const string FIELD_PREREQUISITE_VERIFICATION_FORM_STATUS          = 'PrerequisiteVerificationFormStatus__c';
 	public const string FIELD_PAYMENT_METHOD              = 'PaymentMethod__c';
 	public const string FIELD_REGISTRATION_FEE            = 'RegistrationFee__c';
