@@ -22,6 +22,8 @@ class ClassRegistration extends ModelsSalesforce {
 	public const string FIELD_STUDENT_LAST_NAME = 'ClassRegistrationLastName__c';
 	public const string FIELD_STUDENT_SUFFIX_NAME = 'ClassRegistrationSuffixName__c';
 	public const string FIELD_OTI_APPROVAL                = 'OTIApproval__c';
+	public const string FIELD_OTI_APPROVAL_REASON           = 'OTIDecisionReason__c';
+	public const string FIELD_PREREQUISITE_VERIFICATION_FORM_STATUS          = 'PrerequisiteVerificationFormStatus__c';
 	public const string FIELD_PAYMENT_METHOD              = 'PaymentMethod__c';
 	public const string FIELD_REGISTRATION_FEE            = 'RegistrationFee__c';
 	public const string FIELD_STATUS                      = 'Status__c';
@@ -74,6 +76,8 @@ class ClassRegistration extends ModelsSalesforce {
 	public const string OTI_APPROVAL_NOT_APPROVED = 'Not Approved';
 	public const string OTI_APPROVAL_PENDING = 'Pending';
 	public const string OTI_APPROVAL_OUT_OF_REGION = 'Out of Region';
+	public const string PREREQUISITE_VERIFICATION_FORM_STATUS_AWAITING_PVF          = 'Awaiting PVF';
+	public const string PREREQUISITE_VERIFICATION_FORM_STATUS_RECEIVED_PVF          = 'Received PVF';
 
 	/**
 	 * Get the first name of the attendee from the metadata saved in for the attendee post.
